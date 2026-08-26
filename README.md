@@ -1,139 +1,176 @@
-# Hi, I'm Shaunak Roy 👋
+# Shaunak Roy
 
-### PhD in Physics | Quantitative Research | Statistical Physics | Complex Systems
+### PhD in Physics · Statistical Physics · Complex Systems · Quantitative Research
 
-I am a physicist and quantitative researcher with a background in **statistical physics, stochastic modelling, and complex systems**.
+I am a theoretical and computational physicist working at the intersection of **statistical physics, complex systems, stochastic processes, network science, and quantitative modelling**.
 
-My doctoral research at **IISER Pune** focused on understanding the emergence of failures in complex networks driven by intrinsic fluctuations, with an emphasis on **extreme events, robustness, vulnerability, critical phenomena, and interventions**.
+My research focuses on understanding how **microscopic stochastic fluctuations can generate macroscopic collective behaviour and extreme events** in interacting systems. My doctoral research investigates failure, vulnerability, resilience, and intervention in complex networks.
 
-I am currently expanding this quantitative and mathematical framework toward **quantitative finance, risk management, stochastic processes, and financial modelling**.
+I am also interested in applying these ideas to **financial markets, portfolio risk, systemic risk, and stochastic financial modelling**.
 
 ---
 
 ## 🔬 Research
 
-### PhD Research — Complex Networks & Failure Dynamics
+### Complex Systems & Network Science
 
-**Thesis:**
-*Approach to Failures in Complex Networks and Possible Interventions*
+My doctoral research focuses on stochastic failure dynamics in complex networks.
 
-My research investigates how microscopic fluctuations can lead to macroscopic failures in complex systems.
+I have worked on:
 
-Key areas include:
-
-* Stochastic models of complex-network failure
-* Extreme events and rare-event dynamics
+* Extreme events in stochastic network systems
 * Capacity–load relationships
-* Critical conditions for collective failure
-* Node vulnerability and failure probability
-* Network robustness and resilience
+* Network failure and resilience
+* Node vulnerability and failure probabilities
+* Failure propagation in interacting systems
+* Critical phenomena and collective failure
+* Network topology and structural effects
 * Repair and intervention strategies
-* Collective failure dynamics
-* Statistical and ensemble-based analysis
-* Simulations of lattice, random, scale-free, small-world, and fully connected networks
+* Large-scale ensemble simulations
+* Statistical analysis of stochastic variation
 
-**Publication:**
-*Approach to Network Failure Due to Intrinsic Fluctuations*
-**Physical Review E (2026)**
+I have studied a range of network architectures, including **lattice, random, scale-free, small-world, and fully connected networks**.
 
 ---
 
-## 📈 Quantitative Research
+## 📊 Quantitative Finance
 
-I am particularly interested in problems where **probability, stochastic processes, statistical mechanics, and computational modelling** can be used to understand complex systems and uncertainty.
+I am developing a quantitative finance research direction based on my background in **probability, stochastic processes, statistical modelling, numerical simulation, and complex systems**.
 
-Current areas of exploration include:
+Areas of interest include:
 
-* Quantitative finance
-* Stochastic processes
-* Financial risk management
-* Asset–liability management
+* Financial mathematics
+* Stochastic asset-return models
+* Geometric Brownian Motion
+* Monte Carlo methods
+* Portfolio theory
 * Portfolio risk
-* Monte Carlo simulation
-* Time-series analysis
-* Derivatives and financial mathematics
-* Statistical modelling
-* Computational finance
+* Risk modelling
+* Financial time series
+* Volatility and correlation
+* Systemic risk
+* Financial contagion
+* Asset–liability management
 
-My goal is to bring the mathematical and computational perspective developed through physics research to quantitative problems in finance.
-
----
-
-## 💻 Technical Skills
-
-**Programming & Computing**
-
-`Python` · `C` · `SQL` · `Linux` · `Git`
-
-**Python ecosystem**
-
-`NumPy` · `Pandas` · `SciPy` · `Matplotlib`
-
-**Quantitative Methods**
-
-`Monte Carlo Simulation` · `Stochastic Processes` · `Statistical Modelling` · `Time-Series Analysis` · `Numerical Methods`
-
-**Research Computing**
-
-`Scientific Computing` · `HPC / Cluster Computing` · `Large-scale Simulations` · `Statistical & Ensemble Analysis`
+I have also worked on computational approaches to **portfolio management, portfolio insurance, stochastic asset-return modelling, Monte Carlo simulation, and portfolio risk analysis**.
 
 ---
 
 ## 🚀 Selected Projects
 
-### 📊 Quantitative Finance
+### 🌐 Extreme Events in Complex Networks
 
-Exploring computational approaches to financial modelling and risk:
+A theoretical and computational framework for studying extreme fluctuations in stochastic network systems.
 
-* Monte Carlo simulation
-* Geometric Brownian Motion
-* Portfolio risk analysis
-* Statistical analysis of financial time series
-* Asset–liability management
-* Portfolio insurance and risk-management strategies
-
-### 🌐 Complex Networks
-
-Computational investigation of failure and resilience in complex networks:
-
-* Network failure dynamics
-* Intrinsic fluctuations
-* Extreme events
-* Network robustness
-* Vulnerability and intervention
-* Large-scale numerical simulations
+**Focus:** threshold exceedance · failure probability · collective failure · stochastic fluctuations
 
 ---
 
-## 📚 Background
+### 🔗 Network Vulnerability & Failure Propagation
+
+Computational investigation of node-level vulnerability and failure propagation using ensemble simulations.
+
+**Focus:** network topology · node degree · local neighbourhood structure · failure time
+
+---
+
+### 🛠️ Network Repair & Resilience
+
+Study of delayed node-repair strategies following extreme-event-induced network failure.
+
+**Focus:** repair strategies · critical repair time · network functionality · resilience
+
+---
+
+### 📈 Portfolio Optimization & Risk
+
+Computational work on quantitative portfolio management and risk-management frameworks.
+
+**Focus:** portfolio optimization · portfolio insurance · stochastic asset returns · Monte Carlo simulation · portfolio risk
+
+---
+
+## 💻 Technical Skills
+
+### Programming
+
+`Python` · `C` · `Bash` · `SQL`
+
+### Scientific Computing
+
+`NumPy` · `SciPy` · `Pandas` · `Matplotlib` · `NetworkX`
+
+### Mathematics
+
+`Probability` · `Statistics` · `Linear Algebra` · `Differential Equations`
+`Stochastic Processes` · `Numerical Methods` · `Optimization`
+
+### Complex Systems
+
+`Network Science` · `Random Walks` · `Percolation` · `Centrality Measures`
+`Community Detection` · `Critical Phenomena` · `Scaling Analysis`
+
+### Simulation & HPC
+
+`Monte Carlo Methods` · `Stochastic Simulation` · `Ensemble Simulation`
+`Linux` · `SLURM` · `Parallel Computing` · `Cluster Computing`
+
+### Quantitative Finance
+
+`Financial Mathematics` · `Geometric Brownian Motion` · `Portfolio Theory`
+`Risk Modelling` · `Financial Time Series` · `Volatility` · `Systemic Risk`
+
+My CV specifically lists Python, C, Bash, NumPy, SciPy, Pandas, Matplotlib, NetworkX, Linux, SLURM, parallel/cluster computing, and large-scale numerical simulation among my technical toolkit.
+
+---
+
+## 📚 Publication
+
+**Shaunak Roy, Vimal Kishore, M. S. Santhanam (2026)**
+*Approach to Network Failure Due to Intrinsic Fluctuations*
+**Physical Review E (Letters)**
+
+---
+
+## 🎓 Background
 
 **PhD in Physics**
-IISER Pune · 2019–2026
+Indian Institute of Science Education and Research (IISER Pune)
+2019–2026
 
 **M.S. in Physics**
-IISER Pune · 2017–2019
+Indian Institute of Science Education and Research (IISER Pune)
+2017–2019
 
 **B.Sc. in Physics**
-University of Calcutta · 2012–2015
+University of Calcutta
+2012–2015
 
 ---
 
-## 🎯 What I'm Interested In
+## 🎯 Research Interests
 
-I am interested in quantitative problems at the intersection of:
+I am particularly interested in problems involving:
 
-**Physics → Mathematics → Computation → Finance**
+**Stochasticity → Interaction → Emergence → Extreme Events → Systemic Behaviour**
 
-In particular, I enjoy problems involving uncertainty, stochastic dynamics, nonlinear interactions, rare events, and emergent behaviour.
-
----
-
-## 📫 Connect With Me
-
-* 💼 [LinkedIn](YOUR_LINKEDIN_URL)
-* 📚 [Google Scholar](YOUR_GOOGLE_SCHOLAR_URL)
-* 📄 [Curriculum Vitae](YOUR_CV_URL)
+and in understanding how these ideas can be translated across domains, from **physical and biological networks to financial markets and risk systems**.
 
 ---
 
-*"Understanding complex systems begins with understanding how simple fluctuations become collective phenomena."*
+## 🔗 Connect
+
+📄 **CV:** [Curriculum Vitae](YOUR_CV_LINK)
+
+💼 **LinkedIn:** [LinkedIn](YOUR_LINKEDIN_LINK)
+
+📚 **ResearchGate:** [ResearchGate](YOUR_RESEARCHGATE_LINK)
+
+🔬 **Google Scholar:** [Google Scholar](YOUR_GOOGLE_SCHOLAR_LINK)
+
+---
+
+### Currently Exploring
+
+`Quantitative Finance` · `Risk Management` · `Stochastic Modelling`
+`Financial Time Series` · `Portfolio Theory` · `Asset–Liability Management`
