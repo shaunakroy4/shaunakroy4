@@ -160,17 +160,17 @@ and in understanding how these ideas can be translated across domains, from **ph
 
 ## 🔗 Connect
 
-📄 **CV:** [Curriculum Vitae](YOUR_CV_LINK)
+📄 **CV:** [Curriculum Vitae](https://github.com/shaunakroy4/shaunakroy4/blob/main/CV_Shaunak_Roy.pdf)
 
-💼 **LinkedIn:** [LinkedIn](YOUR_LINKEDIN_LINK)
+💼 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/shaunak-roy-aa3919229/)
 
-📚 **ResearchGate:** [ResearchGate](YOUR_RESEARCHGATE_LINK)
+📚 **ResearchGate:** [ResearchGate](https://www.researchgate.net/profile/Shaunak-Roy-2)
 
-🔬 **Google Scholar:** [Google Scholar](YOUR_GOOGLE_SCHOLAR_LINK)
 
 ---
 
 ### Currently Exploring
 
 `Quantitative Finance` · `Risk Management` · `Stochastic Modelling`
-`Financial Time Series` · `Portfolio Theory` · `Asset–Liability Management`
+`Financial Time Series` · `Portfolio Theory` · `Asset–Liability Management`.
+`Machine Learning and AI`. `Languages: C++ and R`
